@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="تست دیابت" content="پروژه ی تشخیص دیابت با ML">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+<h1 style="text-align: center;font-size: xx-large;">به پروژه ی تشخیص دیابت خوش آمدید</h1>
+<form  style="margin: 0 auto;width: 300px;text-align: center;" method="POST" action="/" autocomplete="off">
+    <input type="number" name="age" placeholder="سن" required style="width: 80%;max-width: 400px;border-radius: 5px;margin-bottom: 10px;">
+    <input type="number" name="weight_kg" placeholder="وزن (کیلوگرم)" step="0.1" required style="width: 80%;max-width: 400px;border-radius: 5px;margin-bottom: 10px;">
+    <input type="number" name="height_cm" placeholder="قد (سانتی‌متر)" step="0.1" required style="width: 80%;max-width: 400px;border-radius: 5px;margin-bottom: 10px;">
+    <input type="number" name="cholesterol" placeholder="کلسترول" required style="width: 80%;max-width: 400px;border-radius: 5px;margin-bottom: 10px;">
+    <input type="number" name="blood_pressure" placeholder="فشار خون" required style="width: 80%;max-width: 400px;border-radius: 5px;margin-bottom: 10px;">
+    <button type="submit" style="width: 80%;max-width: 400px;border-radius: 5px;background-color: green;cursor: pointer;">پیش‌بینی کن</button>
+</form>
+{% if prediction %}
+<div style="width: 80%; max-width: 400px; margin: 20px auto; 
+            padding: 15px; border: 2px solid #4CAF50; 
+            border-radius: 10px; text-align: center; background-color: #f0fff0;">
+    <p style="margin:0; font-size: large; color: darkgreen;">نتیجه: {{ prediction }}</p>
+</div>
+{% endif %}
+
+
+</body>
+
+
+
+</html>
